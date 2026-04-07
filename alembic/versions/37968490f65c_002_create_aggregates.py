@@ -1,0 +1,35 @@
+"""002_create_aggregates
+
+Revision ID: 37968490f65c
+Revises: d45ff842aa96
+Create Date: 2026-03-23 21:06:18.842729
+
+"""
+from typing import Sequence, Union
+
+from alembic import op
+import sqlalchemy as sa
+
+
+# revision identifiers, used by Alembic.
+revision: str = '37968490f65c'
+down_revision: Union[str, Sequence[str], None] = 'd45ff842aa96'
+branch_labels: Union[str, Sequence[str], None] = None
+depends_on: Union[str, Sequence[str], None] = None
+
+
+def upgrade() -> None:
+    """Upgrade schema."""
+    op.create_table(
+        "aggregates",
+        sa.Column("student_id", sa.String, nullable=False),
+        sa.Column("subject_id", sa.String, nullable=False),
+        sa.Column("mean", sa.Float),
+        sa.Column("variance", sa.Float),
+        sa.PrimaryKeyConstraint("student_id", "subject_id"),
+    )
+
+
+def downgrade() -> None:
+    """Downgrade schema."""
+    op.drop_table("aggregates")

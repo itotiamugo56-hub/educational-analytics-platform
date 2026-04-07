@@ -1,0 +1,33 @@
+{
+  "mode": "streaming",
+  "tenant_id": "t_001",
+  "records": [
+    {
+      "tenant_id": "t_001",
+      "student_id": "s_101",
+      "subject_id": "math",
+      "exam_id": "ex_1",
+      "score": 85.0,
+      "timestamp": 1742900000,
+      "attendance_count": 1
+    },
+    {
+      "tenant_id": "t_001",
+      "student_id": "s_101",
+      "subject_id": "science",
+      "exam_id": "ex_2",
+      "score": 92.0,
+      "timestamp": 1742901000,
+      "attendance_count": 1
+    },
+    {
+      "tenant_id": "t_001",
+      "student_id": "s_102",
+      "subject_id": "math",
+      "exam_id": "ex_1",
+      "score": 78.0,
+      "timestamp": 1742900000,
+      "attendance_count": 1
+    }
+  ]
+}
